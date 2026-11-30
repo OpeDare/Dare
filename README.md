@@ -1,0 +1,2 @@
+# Dare
+To make money
